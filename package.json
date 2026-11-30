@@ -190,6 +190,6 @@
     "forwarded-parse": "2.2.0",
     "hash-wasm": "^4.13.0",
     "ipaddr.js": "2.5.0",
-    "rate-limiter-flexible": "11.5.0"
+    "rate-limiter-flexible": "11.6.1"
   }
 }
